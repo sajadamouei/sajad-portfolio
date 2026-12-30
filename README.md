@@ -1,21 +1,22 @@
-# Sajad Amouei Sheshkal | AI Engineering Portfolio
+# Sajad Amouei Sheshkal | AI/ML Engineering Portfolio
 
 Welcome to the source code of my personal portfolio: **[sajad.no](https://sajad.no)**.
 
 ## About Me
 
-I'm an AI Engineer based in Oslo, Norway, with over four years of experience across applied machine learning, deep learning, computer vision, and AI research.
+I'm an AI/ML Engineer based in Oslo, Norway, with over four years of experience across research and industry and a strong background in computer science, machine learning, deep learning, and computer vision.
 
-My background includes industrial PhD research and industry projects, with a growing focus on building practical AI applications using LLMs, RAG, AI agents, and cloud technologies.
+My experience includes industrial PhD research, production RAG applications, agentic AI systems, and AI-assisted business automation. I combine analytical thinking and software engineering to understand business challenges, evaluate different approaches, and build practical solutions.
 
 This portfolio brings together my engineering projects, professional experience, technical skills, and research publications.
 
 ## AI & Engineering Skills
 
-- **LLMs & AI Agents:** RAG, LangGraph, LangChain, MCP, FAISS, generative AI
-- **Machine Learning:** PyTorch, Keras, scikit-learn, computer vision, model evaluation
-- **Backend & Cloud:** Python, FastAPI, REST APIs, Docker, Azure, CI/CD
-- **Development:** TypeScript, React, Next.js, SQL, Git
+- **LLMs & AI Agents:** LLMs, RAG, LangGraph, LangChain, MCP, FAISS, Azure OpenAI, Generative AI
+- **Machine Learning:** Classical ML, Deep Learning, Computer Vision, PyTorch, Keras, scikit-learn, MLflow, Explainable AI, Model Evaluation
+- **Backend & Cloud:** Python, FastAPI, REST APIs, Docker, Azure AI Services, Azure Container Apps, CI/CD
+- **Development:** TypeScript, React, Next.js, SQL, PostgreSQL, Git
+- **Microsoft Power Platform:** Power Apps, Power Automate, Dataverse, Copilot Studio
 
 ## Portfolio Technology
 
